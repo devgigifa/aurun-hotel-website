@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurum — Luxury Hotel Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+      <div class="nav__logo">
+        <span class="nav__logo-mark">A</span>
+        <span class="nav__logo-text">URUM</span>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#explore">Stories</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav__book btn--gold">Reserve a Room</button>
+      <button class="nav__hamburger" id="menu-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero" id="home">
+      <div class="hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1600&q=80"
+          alt="Aurum Hotel exterior"
+          class="hero__img"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow">Est. 1927 · Monaco</p>
+        <h1 class="hero__headline">
+          <span class="hero__headline-line">Where</span>
+          <span class="hero__headline-line hero__headline-line--gold">luxury</span>
+          <span class="hero__headline-line">meets silence.</span>
+        </h1>
+        <p class="hero__sub">
+          Twelve handpicked properties across five continents.<br />
+          Each one a world of its own.
+        </p>
+        <div class="hero__cta">
+          <a href="#booking" class="btn btn--gold">Explore Residences</a>
+          <a href="#about" class="btn btn--ghost">Our Story</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+
+      <!-- floating badge -->
+      <div class="hero__badge">
+        <div class="hero__badge-inner">
+          <span class="hero__badge-num">98%</span>
+          <span class="hero__badge-label">Guest<br/>Satisfaction</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- BOOKING BAR -->
+    <section class="booking" id="booking">
+      <div class="booking__inner">
+        <div class="booking__field">
+          <label>CHECK-IN</label>
+          <div class="booking__input-wrap">
+            <i class="ri-calendar-line"></i>
+            <input type="date" />
+          </div>
+        </div>
+        <div class="booking__divider"></div>
+        <div class="booking__field">
+          <label>CHECK-OUT</label>
+          <div class="booking__input-wrap">
+            <i class="ri-calendar-line"></i>
+            <input type="date" />
+          </div>
+        </div>
+        <div class="booking__divider"></div>
+        <div class="booking__field">
+          <label>GUESTS</label>
+          <div class="booking__input-wrap">
+            <i class="ri-user-line"></i>
+            <select>
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4+ Guests</option>
+            </select>
+          </div>
+        </div>
+        <div class="booking__divider"></div>
+        <div class="booking__field">
+          <label>PROPERTY</label>
+          <div class="booking__input-wrap">
+            <i class="ri-map-pin-line"></i>
+            <select>
+              <option>Any Location</option>
+              <option>Monaco</option>
+              <option>Maldives</option>
+              <option>Santorini</option>
+              <option>Kyoto</option>
+            </select>
+          </div>
+        </div>
+        <button class="booking__btn btn--gold">Check Availability</button>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="about__text">
+        <p class="eyebrow">Our Philosophy</p>
+        <h2 class="section-title">Crafted for those<br /><em>who know.</em></h2>
+        <p class="body-text">
+          Aurum was born from a singular conviction: that true luxury is 
+          not about excess — it is about precision. Every detail curated, 
+          every moment considered. We serve the discerning few who understand 
+          the difference.
+        </p>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__num">12</span>
+            <span class="stat__label">Properties</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">5</span>
+            <span class="stat__label">Continents</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">97yr</span>
+            <span class="stat__label">Heritage</span>
+          </div>
+        </div>
+        <a href="#" class="link-arrow">Read our story <i class="ri-arrow-right-line"></i></a>
+      </div>
+      <div class="about__visual">
+        <img
+          src="https://images.unsplash.com/photo-1551882547-ff40c4a49f8b?w=800&q=80"
+          alt="Aurum hotel lobby"
+          class="about__img about__img--main"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=400&q=80"
+          alt="Aurum detail"
+          class="about__img about__img--accent"
+        />
+      </div>
+    </section>
+
+    <!-- ROOMS -->
+    <section class="rooms section" id="rooms">
+      <div class="rooms__header">
+        <p class="eyebrow">Residences</p>
+        <h2 class="section-title">A place to call<br /><em>your own.</em></h2>
+      </div>
+      <div class="rooms__grid">
+
+        <div class="room-card room-card--wide">
+          <div class="room-card__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80"
+              alt="Grand Ocean Suite"
+            />
+            <span class="room-card__tag">Most Popular</span>
+          </div>
+          <div class="room-card__body">
+            <div class="room-card__top">
+              <h3 class="room-card__name">Grand Ocean Suite</h3>
+              <span class="room-card__price">from <strong>$899</strong>/night</span>
+            </div>
+            <p class="room-card__desc">
+              270° panoramic ocean views, a private terrace, and a Butler on call around the clock.
+            </p>
+            <div class="room-card__amenities">
+              <span><i class="ri-ruler-line"></i> 120 m²</span>
+              <span><i class="ri-user-line"></i> Up to 3</span>
+              <span><i class="ri-cup-line"></i> Breakfast incl.</span>
+              <span><i class="ri-ship-line"></i> Sea view</span>
+            </div>
+            <button class="btn btn--gold">Book This Suite</button>
+          </div>
+        </div>
+
+        <div class="room-card">
+          <div class="room-card__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&q=80"
+              alt="Urban Penthouse"
+            />
+          </div>
+          <div class="room-card__body">
+            <div class="room-card__top">
+              <h3 class="room-card__name">Urban Penthouse</h3>
+              <span class="room-card__price">from <strong>$599</strong>/night</span>
+            </div>
+            <p class="room-card__desc">City skyline at your feet. Rooftop terrace included.</p>
+            <div class="room-card__amenities">
+              <span><i class="ri-ruler-line"></i> 80 m²</span>
+              <span><i class="ri-user-line"></i> Up to 2</span>
+            </div>
+            <button class="btn btn--outline">Book Now</button>
+          </div>
+        </div>
+
+        <div class="room-card">
+          <div class="room-card__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=600&q=80"
+              alt="Garden Retreat"
+            />
+          </div>
+          <div class="room-card__body">
+            <div class="room-card__top">
+              <h3 class="room-card__name">Garden Retreat</h3>
+              <span class="room-card__price">from <strong>$449</strong>/night</span>
+            </div>
+            <p class="room-card__desc">Private garden, plunge pool, and perfect stillness.</p>
+            <div class="room-card__amenities">
+              <span><i class="ri-ruler-line"></i> 95 m²</span>
+              <span><i class="ri-user-line"></i> Up to 4</span>
+            </div>
+            <button class="btn btn--outline">Book Now</button>
+          </div>
+        </div>
+
+      </div>
+      <div class="rooms__footer">
+        <a href="#" class="link-arrow">View all 24 room types <i class="ri-arrow-right-line"></i></a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="services__bg">
+        <img
+          src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600&q=80"
+          alt="services"
+        />
+        <div class="services__overlay"></div>
+      </div>
+      <div class="services__content section">
+        <p class="eyebrow eyebrow--light">Services</p>
+        <h2 class="section-title section-title--light">Strive only<br /><em>for the best.</em></h2>
+        <div class="services__grid">
+          <div class="service-item">
+            <div class="service-item__icon"><i class="ri-shield-star-line"></i></div>
+            <h4>Discreet Security</h4>
+            <p>24/7 expert protection, invisible yet ever-present.</p>
+          </div>
+          <div class="service-item">
+            <div class="service-item__icon"><i class="ri-goblet-line"></i></div>
+            <h4>Private Dining</h4>
+            <p>Michelin-starred chefs. Your table, anytime.</p>
+          </div>
+          <div class="service-item">
+            <div class="service-item__icon"><i class="ri-flight-takeoff-line"></i></div>
+            <h4>Private Transfers</h4>
+            <p>Helicopter, yacht, or limousine — we arrange it all.</p>
+          </div>
+          <div class="service-item">
+            <div class="service-item__icon"><i class="ri-leaf-line"></i></div>
+            <h4>Wellness & Spa</h4>
+            <p>Bespoke treatments rooted in ancient traditions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPLORE / STORIES -->
+    <section class="stories section" id="explore">
+      <div class="stories__header">
+        <p class="eyebrow">Stories</p>
+        <h2 class="section-title">Dispatches from<br /><em>the extraordinary.</em></h2>
+      </div>
+      <div class="stories__grid">
+        <article class="story-card story-card--featured">
+          <img
+            src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=900&q=80"
+            alt="Santorini at dawn"
+          />
+          <div class="story-card__body">
+            <span class="story-card__cat">Travel</span>
+            <h3>Santorini at dawn: why the first light changes everything.</h3>
+            <p class="story-card__date">March 2024</p>
+          </div>
+        </article>
+        <article class="story-card">
+          <img
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80"
+            alt="Pool story"
+          />
+          <div class="story-card__body">
+            <span class="story-card__cat">Lifestyle</span>
+            <h3>The art of doing nothing — and doing it well.</h3>
+            <p class="story-card__date">January 2024</p>
+          </div>
+        </article>
+        <article class="story-card">
+          <img
+            src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=600&q=80"
+            alt="Food story"
+          />
+          <div class="story-card__body">
+            <span class="story-card__cat">Gastronomy</span>
+            <h3>Our new tasting menu: a journey through five seasons.</h3>
+            <p class="story-card__date">February 2024</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="testimonial">
+      <div class="testimonial__inner">
+        <i class="ri-double-quotes-l testimonial__quote-icon"></i>
+        <blockquote>
+          Aurum is not a hotel. It is a feeling — and one you never want to leave.
+        </blockquote>
+        <cite>— Charlotte M., Monaco</cite>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="nav__logo-mark">A</span>
+            <span class="nav__logo-text">URUM</span>
+          </div>
+          <p>
+            Twelve properties. Five continents.<br />
+            One standard: exceptional.
+          </p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="Facebook"><i class="ri-facebook-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+            <a href="#" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
+          </div>
+        </div>
+
+        <nav class="footer__nav">
+          <div class="footer__nav-col">
+            <h5>Explore</h5>
+            <ul>
+              <li><a href="#">Our Properties</a></li>
+              <li><a href="#">Room Types</a></li>
+              <li><a href="#">Special Offers</a></li>
+              <li><a href="#">Experiences</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h5>Services</h5>
+            <ul>
+              <li><a href="#">Concierge</a></li>
+              <li><a href="#">Private Dining</a></li>
+              <li><a href="#">Spa & Wellness</a></li>
+              <li><a href="#">Airport Transfers</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h5>Contact</h5>
+            <ul>
+              <li><a href="mailto:hello@aurum.com">hello@aurum.com</a></li>
+              <li><a href="tel:+377123456">+377 12 34 56</a></li>
+              <li><a href="#">Press & Media</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2024 Aurum Hotel Collection. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
